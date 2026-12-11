@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125003311064",
+    "project_id": "officeattendance-227d9",
+    "storage_bucket": "officeattendance-227d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125003311064:android:e51e66a1c63b09bbc274ad",
+        "android_client_info": {
+          "package_name": "com.office.attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwXKnGn5rEYulFSCtt_PJYqu579EQOJkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
