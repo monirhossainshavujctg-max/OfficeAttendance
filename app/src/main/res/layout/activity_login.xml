@@ -160,7 +160,7 @@
             android:layout_marginTop="14dp"
             android:gravity="center"
             android:paddingHorizontal="24dp"
-            android:text="নোট: Firebase Email/Password সক্রিয় করতে app/ ফোল্ডারে google-services.json যুক্ত করুন।"
+            android:text="SHEIKH MONIR HOSSAIN"
             android:textColor="@color/text_secondary"
             android:textSize="11sp" />
 
